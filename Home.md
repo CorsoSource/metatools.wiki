@@ -1,6 +1,5 @@
-# _Tools to build tools_
-
-## An eclectic collection of must-have functionality
+# **Ignition Metatools**: _Tools to build tools_
+_An eclectic collection of must-have functionality_
 
 Given that Ignition has a full Python implementation backing it, there's vast untapped potential for extensibility. Add that it is implemented in Java and that it has direct interop with Java objects, scripting has shocking power on the platform. These modules, functions, classes, and tools bring out some of the more interesting options.
 
