@@ -1,10 +1,23 @@
-# Ignition Metatools
-_Tools to build tools_
+# _Tools to build tools_
 
-# An eclectic collection of must-have functionality
+## An eclectic collection of must-have functionality
+
 Given that Ignition has a full Python implementation backing it, there's vast untapped potential for extensibility. Add that it is implemented in Java and that it has direct interop with Java objects, scripting has shocking power on the platform. These modules, functions, classes, and tools bring out some of the more interesting options.
 
-# Modules
+## Quick Overview
+
+Each module covers a specific theme, from threading to converting datatypes to faking modules. There's even a module for profiling your code 😉! There's enough here to make navigating a bit tricky and there's no telling which bit is the solution to the problem du jour. So there are a couple tables of content here, one by commonly/heavily used functionality, and the other by module/theme.
+
+# By Tool
+* `p` `pdir`
+* `@async`
+* `Logger`
+* `ExtraGlobal`
+* `@semaphore`
+* `@memoize`
+* `Expression`
+
+# By Module
 
 ## Helpers
 * pretty
