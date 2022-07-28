@@ -9,7 +9,7 @@ Each module covers a specific theme, from threading to converting datatypes to f
 
 # By Tool
 * [p](https://github.com/CorsoSource/metatools/wiki/pretty#p) [pdir](https://github.com/CorsoSource/metatools/wiki/pretty#pdir)
-* `@async`
+* [@async](https://github.com/CorsoSource/metatools/wiki/thread#async)
 * `Logger`
 * `ExtraGlobal`
 * `@semaphore`
