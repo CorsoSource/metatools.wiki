@@ -1,5 +1,14 @@
 # Pretty Print
 
+Display objects in an easy to read way. 
+
+No more scrolling for half a mile to try to read what a dictionary is, or a dataset, or a list. 
+
+Or use it to remind yourself what the arguments to a function are. 
+
+Or inspect what the properties of a Java class are.
+
+
 # Quickstart
 
 Install so all REPL output is pretty printed by default:
